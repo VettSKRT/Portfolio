@@ -19,7 +19,7 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Auveta Rizky Pratama",
   description: "Full stack developer portfolio",
 };
 

@@ -28,7 +28,7 @@ export default function HeroSection() {
           className="flex max-w-2xl flex-col gap-6"
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] as const }}
         >
           <h1 className="font-display text-5xl font-medium leading-[1.05] tracking-tight text-foreground sm:text-7xl">
             Auveta Rizky
@@ -65,10 +65,10 @@ export default function HeroSection() {
         </motion.div>
 
         <motion.div
-          className="relative flex h-40 w-40 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/10 bg-surface font-display text-3xl text-foreground/80 sm:h-52 sm:w-52 sm:text-4xl"
+          className="relative flex h-52 w-52 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/10 bg-surface font-display text-3xl text-foreground/80 sm:h-72 sm:w-72 sm:text-4xl"
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] as const }}
         >
           {photoFailed ? (
             "ARP"
@@ -77,7 +77,7 @@ export default function HeroSection() {
               src={PROFILE_PHOTO}
               alt="Auveta Rizky Pratama"
               fill
-              sizes="208px"
+              sizes="288px"
               className="object-cover"
               onError={() => setPhotoFailed(true)}
             />
