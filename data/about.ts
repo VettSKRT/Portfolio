@@ -117,7 +117,7 @@ export const roadmap: RoadmapMilestone[] = [
   {
     period: "Step 2",
     title: "Frontend with React",
-    description: "Built component-based interfaces with React across projects like Agrantara, Posyandu, and Village Potential.",
+    description: "Built component-based interfaces with React across projects like Agrantara and Village Potential.",
   },
   {
     period: "Step 3",
