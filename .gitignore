@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI tool configs / installed skills (local dev tooling, not project source)
+.agent/
+.agents/
+.claude/
+.gemini/
+.impeccable/
+skills-lock.json
+
+# Another Stuff
+AGENTS.md
+CLAUDE.md
