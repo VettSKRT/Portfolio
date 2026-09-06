@@ -31,11 +31,15 @@ export const certifications: Certification[] = [
 export const skillGroups: SkillGroup[] = [
   {
     category: "Web Development",
-    items: ["HTML", "CSS", "JavaScript", "PHP", "Python"],
+    items: ["HTML", "CSS", "JavaScript", "TypeScript", "PHP", "Python"],
   },
   {
     category: "Framework",
-    items: ["Laravel", "Express.js", "React"],
+    items: ["React", "Next.js", "Node.js", "Express.js", "Laravel"],
+  },
+  {
+    category: "Database",
+    items: ["MySQL", "PostgreSQL"],
   },
   {
     category: "Data Analysis",
@@ -94,7 +98,7 @@ export const education: EducationItem[] = [
   {
     institution: "Telkom University",
     program: "Sistem Informasi",
-    period: "Sep 2022 – Present",
+    period: "Sep 2022 – Sep 2026",
   },
   {
     institution: "SMAIT Thariq Bin Ziyad",
